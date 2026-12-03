@@ -9,6 +9,9 @@ This is an unsigned test candidate; the repository remains private.
 
 ## About SSV
 
+Read the [project introduction, history, and design philosophy](INTRODUCTION.md),
+with an [editable Word edition](INTRODUCTION.docx?raw=true) reserving its first page for a personal preface.
+
 SSV is a local-first civilian visualization of the Solar System with explicit
 data provenance, time controls, lunar surface search, public satellite overlays,
 and private saved places. It is not mission-navigation software.

@@ -1,5 +1,14 @@
 # Star System Viewer
 
+## Windows Download
+
+[Download the Windows x64 ZIP](downloads/Star-System-Viewer-Windows-x64.zip?raw=true).
+Extract the entire ZIP and open **Star-System-Viewer.exe**. No Python, Node or Docker installation is needed.
+See [Windows prerequisites, checksums and limitations](downloads/README.md).
+This is an unsigned test candidate; the repository remains private.
+
+## About SSV
+
 SSV is a local-first civilian visualization of the Solar System with explicit
 data provenance, time controls, lunar surface search, public satellite overlays,
 and private saved places. It is not mission-navigation software.
@@ -10,7 +19,7 @@ retain their own terms; see [license scope](LICENSING.md) and
 
 This source snapshot excludes personal profiles, saved-place backups, databases,
 credentials, build outputs, and the development workspace's Git history.
-The Windows executable is a separate artifact and is not included here.
+The Windows executable is provided separately under `downloads/`, not in source-only exports.
 See [Contributing](CONTRIBUTING.md) for setup and validation,
 [scientific source review](docs/release/scientific-asset-review.md) for data limits,
 and [Windows packaging](docs/release/windows-release-candidate.md) for the

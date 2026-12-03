@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# SQLite cache
+*.sqlite3
+*.db
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Moon raw/source assets stay local unless Git LFS is explicitly configured
+public/assets/moon/source/*
+!public/assets/moon/source/.gitkeep
+public/assets/moon/textures/*.tif
+public/assets/moon/textures/*.tiff
+public/assets/moon/textures/*.exr
+public/assets/moon/textures/*.img
+public/assets/moon/textures/*.lbl
+# Python packaging and test caches
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+
+# Local JPL Development Ephemeris kernels are downloaded, never committed
+backend/data/ephemeris/*
+!backend/data/ephemeris/.gitkeep
+
+# Pilot backups/logs stay local; only documented config examples are versioned.
+*.sqlite3-*
+*.log
+pilot-data/

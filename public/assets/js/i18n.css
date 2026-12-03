@@ -1,0 +1,19 @@
+@import url("./diagnostics.css");
+.language-control { margin: 0 0 14px; padding: 10px; border: 1px solid #495063; border-radius: 7px; background: #0b0e14; color: #eef2ff; font-family: "Times New Roman", serif; }
+.language-control label { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.language-control select { min-width: 145px; max-width: 100%; padding: 7px; font: inherit; background: #131923; color: #eef2ff; border: 1px solid #667086; border-radius: 5px; }
+.language-note { font-size: .8rem; line-height: 1.4; margin: 7px 0 0; color: #b6c1d5; }
+html[dir="rtl"] .app { direction: ltr; }
+html[dir="rtl"] aside, html[dir="rtl"] .map-label, html[dir="rtl"] .saved-places { direction: rtl; text-align: start; }
+html[dir="rtl"] .object-row, html[dir="rtl"] .search-result, html[dir="rtl"] .workspace-go { text-align: start; }
+html[dir="rtl"] .object-system-node { margin-left: 0; margin-right: 10px; }
+html[dir="rtl"] .simulation-grid, html[dir="rtl"] .transit-row { grid-template-columns: 105px minmax(0,1fr); }
+html[dir="rtl"] .map-label { right: 18px; left: auto; }
+html[lang="ar"] { letter-spacing: normal; }
+input[type="datetime-local"], input[type="number"], #simulationTime, code, pre, #shareUrl { direction: ltr; unicode-bidi: isolate; }
+input[type="text"], textarea { unicode-bidi: plaintext; }
+#orbit-view, .scene-canvas { direction: ltr; }
+header:has(> .language-control) { flex-wrap: wrap; }
+header > .language-control { flex: 1 0 100%; }
+html[dir="rtl"] #results button { text-align: start; }
+#details dd, #metadata dd { unicode-bidi: plaintext; }

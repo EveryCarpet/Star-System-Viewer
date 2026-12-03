@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-10-26",
+  "asset_update_date": "2026-11-25",
+  "purpose": "Initial classification, not a complete inventory or export allowlist",
+  "code_license": "Apache-2.0",
+  "release_authorized": false,
+  "history_reviewed": false,
+  "secret_review_complete": false,
+  "exact_binary_dependency_closure_reviewed": false,
+  "categories": [
+    {
+      "id": "ssv-authored",
+      "status": "license_applied",
+      "scope": "SSV-authored portions of backend, frontend, scripts, tests, original docs and configuration",
+      "exceptions": "Copied code, upstream scientific tables and real reference responses retain their own terms, even inside source files"
+    },
+    {
+      "id": "moon-runtime",
+      "status": "reuse_basis_documented_reproduction_evidence_incomplete",
+      "sources": [
+        "https://svs.gsfc.nasa.gov/4720/",
+        "https://svs.gsfc.nasa.gov/help/",
+        "https://planetarynames.wr.usgs.gov/Page/FAQ"
+      ],
+      "evidence": "docs/release/source-use-review-2026-10-02.md",
+      "files": [
+        {
+          "path": "public/assets/moon/textures/moon_color_8k.webp",
+          "bytes": 3641784,
+          "sha256": "7172f96c732face9c187598bf54e3347926ee187e71764ef3d6582a38e0a4e55"
+        },
+        {
+          "path": "public/assets/moon/labels/moon_iau_features.geojson",
+          "bytes": 9875209,
+          "sha256": "6be080ddb589dc223d876d0ba36eec5acefdbe0c4b74f811604cbdfe73154610"
+        }
+      ],
+      "limitation": "Local hashes identify inspected files, not authenticated original downloads. Do not invent missing retrieval timestamps."
+    },
+    {
+      "id": "scientific-source-material",
+      "status": "scope_review_pending",
+      "scope": "Embedded JPL approximate tables, Horizons reference fixture, legacy nearby-star numerical records and source descriptions",
+      "examples": [
+        "backend/app/services/approximate_planetary_ephemeris.py",
+        "backend/tests/fixtures/de440s_horizons_reference.json"
+      ],
+      "limitation": "Not reclassified as Apache; actual source/download publication scope and existing attributions need review"
+    },
+    {
+      "id": "bundled-software",
+      "status": "exact_artifact_review_pending",
+      "scope": "Python/native runtime, frozen imports, React bundle, Linux base packages and their notices",
+      "latest_evidence": "docs/release/windows-runtime-review.md",
+      "known_gaps": [
+        "proxy_tools 0.1.0 upstream notice preserved and source verified; upstream MIT metadata versus BSD source/notice discrepancy remains explicit",
+        "Artifact-bound Windows module/file inventory exists; native subcomponent legal closure remains incomplete",
+        "VC/UCRT ledger identifies 47 candidates, including 44 collected from an unrelated tools directory; exact origin/redistribution evidence remains unverified and a controlled clean build is needed",
+        "Five bundled WebView2 SDK DLLs matched to official archive and original notices preserved; VC/UCRT, Python-native components, NumPy/OpenBLAS and WebBrowserInterop still need review",
+        "Separate React production dependency-notice inventory remains needed"
+      ]
+    }
+  ],
+  "excluded_from_proposed_source_export": [
+    "Parent repository and sibling files",
+    "Unreviewed Git history",
+    "Owner caches/databases and their journal files",
+    "Private annotations, profiles, exports, drafts and credentials",
+    "pilot-data/",
+    "Environments, node_modules, generated builds, logs and test caches",
+    "public/assets/moon/source/ raw contents",
+    "Local ephemeris kernels",
+    "Cached CelesTrak GP/OMM/SATCAT and other provider responses"
+  ],
+  "remaining_gates": [
+    "Review a precise SSV-only source export and its secrets/history boundary",
+    "Resolve or omit unapproved third-party scientific material",
+    "Collect and reconcile actual redistributed software notices",
+    "Build a new license-bearing candidate and revalidate it",
+    "Complete deferred laptop/native-dialog checks without altering the old tested artifact",
+    "Owner approval of exact publication contents and destination"
+  ]
+}

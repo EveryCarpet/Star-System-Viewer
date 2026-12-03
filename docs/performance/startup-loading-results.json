@@ -1,0 +1,560 @@
+{
+  "measuredOn": "2026-09-15",
+  "description": "Cold browser, warm local services; bytes sampled at the first data-backed scene, not full lunar readiness.",
+  "runs": {
+    "before": {
+      "profile": {
+        "latency": 150,
+        "downloadThroughput": 200000,
+        "uploadThroughput": 93750,
+        "cpuSlowdown": 4,
+        "width": 1440,
+        "height": 1000
+      },
+      "browser": "Edg/153.0.4234.32",
+      "samples": [
+        {
+          "viewer": "active",
+          "locale": "en",
+          "run": 1,
+          "controlsMs": 3188.2000000001863,
+          "sceneMs": 6500.299999999814,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 768
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 768
+            }
+          ],
+          "requests": 29,
+          "completedRequests": 25,
+          "transferredBytes": 1099902,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 278536
+        },
+        {
+          "viewer": "active",
+          "locale": "en",
+          "run": 2,
+          "controlsMs": 3897.899999999441,
+          "sceneMs": 7193.399999999441,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2148
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2148
+            }
+          ],
+          "requests": 29,
+          "completedRequests": 25,
+          "transferredBytes": 1099902,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 278536
+        },
+        {
+          "viewer": "active",
+          "locale": "en",
+          "run": 3,
+          "controlsMs": 4355.800000000745,
+          "sceneMs": 7648.700000000186,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2328
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2328
+            }
+          ],
+          "requests": 29,
+          "completedRequests": 25,
+          "transferredBytes": 1099902,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 278536
+        },
+        {
+          "viewer": "active",
+          "locale": "fr",
+          "run": 1,
+          "controlsMs": 3894.0999999996275,
+          "sceneMs": 7170.799999999814,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2284
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2284
+            }
+          ],
+          "requests": 29,
+          "completedRequests": 25,
+          "transferredBytes": 1107402,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 278536
+        },
+        {
+          "viewer": "active",
+          "locale": "fr",
+          "run": 2,
+          "controlsMs": 3971.2000000001863,
+          "sceneMs": 7250.5999999996275,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2396
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2396
+            }
+          ],
+          "requests": 29,
+          "completedRequests": 25,
+          "transferredBytes": 1105902,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 278536
+        },
+        {
+          "viewer": "active",
+          "locale": "fr",
+          "run": 3,
+          "controlsMs": 4143.4000000003725,
+          "sceneMs": 7428.799999999814,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2592
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2592
+            }
+          ],
+          "requests": 29,
+          "completedRequests": 25,
+          "transferredBytes": 1065402,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 278536
+        },
+        {
+          "viewer": "react",
+          "locale": "en",
+          "run": 1,
+          "controlsMs": 1998.1000000005588,
+          "sceneMs": 4125.700000000186,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2012
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2012
+            }
+          ],
+          "requests": 15,
+          "completedRequests": 12,
+          "transferredBytes": 965008,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 265480
+        },
+        {
+          "viewer": "react",
+          "locale": "en",
+          "run": 2,
+          "controlsMs": 1988.2999999998137,
+          "sceneMs": 4013.399999999441,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2004
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2004
+            }
+          ],
+          "requests": 13,
+          "completedRequests": 10,
+          "transferredBytes": 634779,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 265480
+        },
+        {
+          "viewer": "react",
+          "locale": "en",
+          "run": 3,
+          "controlsMs": 2021.9000000003725,
+          "sceneMs": 4040.5,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2036
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2036
+            }
+          ],
+          "requests": 13,
+          "completedRequests": 10,
+          "transferredBytes": 633279,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 265480
+        },
+        {
+          "viewer": "react",
+          "locale": "fr",
+          "run": 1,
+          "controlsMs": 2042,
+          "sceneMs": 4042.100000000559,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2048
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2048
+            }
+          ],
+          "requests": 13,
+          "completedRequests": 10,
+          "transferredBytes": 633279,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 265480
+        },
+        {
+          "viewer": "react",
+          "locale": "fr",
+          "run": 2,
+          "controlsMs": 2042.2999999998137,
+          "sceneMs": 4033.199999999255,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2036
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2036
+            }
+          ],
+          "requests": 13,
+          "completedRequests": 10,
+          "transferredBytes": 633279,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 265480
+        },
+        {
+          "viewer": "react",
+          "locale": "fr",
+          "run": 3,
+          "controlsMs": 2071.399999999441,
+          "sceneMs": 4013.7999999998137,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2028
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2028
+            }
+          ],
+          "requests": 13,
+          "completedRequests": 10,
+          "transferredBytes": 630279,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 265480
+        }
+      ]
+    },
+    "after": {
+      "profile": {
+        "latency": 150,
+        "downloadThroughput": 200000,
+        "uploadThroughput": 93750,
+        "cpuSlowdown": 4,
+        "width": 1440,
+        "height": 1000
+      },
+      "browser": "Edg/153.0.4234.32",
+      "samples": [
+        {
+          "viewer": "active",
+          "locale": "en",
+          "run": 1,
+          "controlsMs": 1983.7999999998137,
+          "sceneMs": 5287.100000000559,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 804
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 804
+            }
+          ],
+          "requests": 29,
+          "completedRequests": 25,
+          "transferredBytes": 906242,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 72876
+        },
+        {
+          "viewer": "active",
+          "locale": "en",
+          "run": 2,
+          "controlsMs": 2871.5999999996275,
+          "sceneMs": 6164.199999999255,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2504
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2504
+            }
+          ],
+          "requests": 29,
+          "completedRequests": 25,
+          "transferredBytes": 903242,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 72876
+        },
+        {
+          "viewer": "active",
+          "locale": "en",
+          "run": 3,
+          "controlsMs": 2826.899999999441,
+          "sceneMs": 6131.899999999441,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2464
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2464
+            }
+          ],
+          "requests": 29,
+          "completedRequests": 25,
+          "transferredBytes": 903242,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 72876
+        },
+        {
+          "viewer": "active",
+          "locale": "fr",
+          "run": 1,
+          "controlsMs": 3938.9000000003725,
+          "sceneMs": 6303.799999999814,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2456
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2456
+            }
+          ],
+          "requests": 30,
+          "completedRequests": 26,
+          "transferredBytes": 952478,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 129612
+        },
+        {
+          "viewer": "active",
+          "locale": "fr",
+          "run": 2,
+          "controlsMs": 3813.9000000003725,
+          "sceneMs": 6227.5,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2340
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2340
+            }
+          ],
+          "requests": 30,
+          "completedRequests": 26,
+          "transferredBytes": 962978,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 129612
+        },
+        {
+          "viewer": "active",
+          "locale": "fr",
+          "run": 3,
+          "controlsMs": 4131.399999999441,
+          "sceneMs": 6461.200000000186,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 2584
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 2584
+            }
+          ],
+          "requests": 30,
+          "completedRequests": 26,
+          "transferredBytes": 959978,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 129612
+        },
+        {
+          "viewer": "react",
+          "locale": "en",
+          "run": 1,
+          "controlsMs": 1651.2999999998137,
+          "sceneMs": 3663.7999999998137,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 1664
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 1664
+            }
+          ],
+          "requests": 13,
+          "completedRequests": 10,
+          "transferredBytes": 599458,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 192659
+        },
+        {
+          "viewer": "react",
+          "locale": "en",
+          "run": 2,
+          "controlsMs": 1641.5,
+          "sceneMs": 3662.2000000001863,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 1656
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 1656
+            }
+          ],
+          "requests": 13,
+          "completedRequests": 10,
+          "transferredBytes": 557458,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 192659
+        },
+        {
+          "viewer": "react",
+          "locale": "en",
+          "run": 3,
+          "controlsMs": 1638.5999999996275,
+          "sceneMs": 3839.4000000003725,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 1648
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 1648
+            }
+          ],
+          "requests": 13,
+          "completedRequests": 10,
+          "transferredBytes": 596458,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 192659
+        },
+        {
+          "viewer": "react",
+          "locale": "fr",
+          "run": 1,
+          "controlsMs": 2214.2000000001863,
+          "sceneMs": 3853.7000000001863,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 1648
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 1648
+            }
+          ],
+          "requests": 14,
+          "completedRequests": 11,
+          "transferredBytes": 601898,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 213099
+        },
+        {
+          "viewer": "react",
+          "locale": "fr",
+          "run": 2,
+          "controlsMs": 2293.899999999441,
+          "sceneMs": 3838.0999999996275,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 1664
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 1664
+            }
+          ],
+          "requests": 14,
+          "completedRequests": 11,
+          "transferredBytes": 588398,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 213099
+        },
+        {
+          "viewer": "react",
+          "locale": "fr",
+          "run": 3,
+          "controlsMs": 2136.699999999255,
+          "sceneMs": 3859.7999999998137,
+          "paint": [
+            {
+              "name": "first-paint",
+              "startTime": 1632
+            },
+            {
+              "name": "first-contentful-paint",
+              "startTime": 1632
+            }
+          ],
+          "requests": 14,
+          "completedRequests": 11,
+          "transferredBytes": 600398,
+          "exceptionCount": 0,
+          "javascriptAndLocaleBytes": 213099
+        }
+      ]
+    }
+  }
+}

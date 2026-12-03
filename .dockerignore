@@ -1,0 +1,43 @@
+# Allowlist: local state, private files and raw assets never enter the build context.
+**
+!Dockerfile
+!LICENSE
+!NOTICE
+!LICENSING.md
+!THIRD_PARTY_NOTICES.md
+!backend/requirements-pilot.txt
+!backend/app/**/*.py
+# Re-include files only: negating a directory also admits its unlisted descendants.
+!public/assets/js/*.mjs
+!public/assets/js/*.css
+!public/assets/js/locales/ar.*.json
+!public/assets/js/locales/zh.*.json
+!public/assets/js/locales/fr.*.json
+!public/assets/js/locales/ru.*.json
+!public/assets/js/locales/es.*.json
+!public/assets/catalog/*.html
+!public/assets/catalog/*.css
+!public/assets/catalog/*.mjs
+!public/assets/info/*.html
+!public/assets/info/*.css
+!public/assets/info/*.mjs
+!public/assets/moon/textures/moon_color_8k.webp
+!public/assets/moon/labels/moon_iau_features.geojson
+!public/assets/data/moon-reference-v1.json
+!public/assets/data/asteroid-references-v1.json
+public/assets/js/ui-messages.mjs
+public/assets/js/ui-prose-messages.mjs
+public/assets/moon/source/**
+
+# Defense in depth even if a private file is later placed under backend/app.
+**/.env*
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/*.sqlite3
+**/*.db
+**/*.bsp
+**/*.log
+**/__pycache__/**
+**/node_modules/**

@@ -1,0 +1,39 @@
+# Isolated Windows release environment, Python 3.14 x64.
+# Does not modify the existing development environment or server pins.
+# Certifi security update accompanies the official Python 3.14.10 SSL fix.
+annotated-doc==0.0.5
+annotated-types==0.8.0
+anyio==4.14.2
+certifi==2026.10.19
+click==8.5.0
+colorama==0.4.6
+fastapi==0.141.1
+h11==0.16.0
+idna==3.19
+jplephem==2.24
+numpy==2.5.2
+pydantic==2.13.5
+pydantic_core==2.46.5
+sgp4==2.27
+skyfield==1.55
+starlette==1.6.0
+typing_extensions==4.16.0
+typing-inspection==0.4.4
+uvicorn==0.52.4
+pywebview==6.2.1
+pythonnet==3.2.1
+clr_loader==0.3.1
+cffi==2.1.1
+pycparser==3.11
+bottle==0.13.4
+proxy_tools==0.1.0
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.8
+altgraph==0.17.5
+pefile==2024.8.26
+pywin32-ctypes==0.2.3
+packaging==26.3
+setuptools==84.0.0
+# Verification tooling only; excluded by the frozen app builder.
+pytest==8.4.2
+

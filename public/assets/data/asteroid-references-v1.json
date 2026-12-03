@@ -1,0 +1,1005 @@
+{
+  "schema_version": 1,
+  "purpose": "Public fixed-epoch asteroid references, not a current ephemeris",
+  "provenance": {
+    "source_url": "https://ssd.jpl.nasa.gov/horizons/",
+    "reuse_guidance": "https://ssd.jpl.nasa.gov/faq.html",
+    "source_updated_at_utc": null,
+    "original_retrieval_at_utc": null,
+    "preparation_script": "scripts/prepare-asteroid-references.py",
+    "extraction": "Allowlisted numeric public state-vector columns only; no owner database is distributed.",
+    "credit": "NASA/JPL Solar System Dynamics, Horizons vectors at the listed reference epochs; SSV reference packaging."
+  },
+  "objects": [
+    {
+      "object_id": "ceres",
+      "slug": "ceres",
+      "name": "Ceres",
+      "object_type": "dwarf_planet",
+      "radius_km": null,
+      "display_color_hex": "#b6a27a",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": 131749246.2746239,
+          "y_km": 384806451.4920675,
+          "z_km": -12088753.24983858
+        },
+        "velocity_km_s": {
+          "x_km_s": -17.31687087414349,
+          "y_km_s": 4.531832183968068,
+          "z_km_s": 3.333674256168939
+        },
+        "distance_from_sun_km": 406915233.13705504,
+        "distance_from_earth_km": 500348009.8211482,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 1;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 100,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "pallas",
+      "slug": "pallas",
+      "name": "Pallas",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#9fa7bb",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": 437725520.3602207,
+          "y_km": 21776945.65501788,
+          "z_km": -52953834.51052887
+        },
+        "velocity_km_s": {
+          "x_km_s": -5.459032327034858,
+          "y_km_s": 13.241550776641,
+          "z_km_s": -8.70554589549486
+        },
+        "distance_from_sun_km": 441454386.23492694,
+        "distance_from_earth_km": 368163802.8499136,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 2;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 101,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "juno",
+      "slug": "juno",
+      "name": "Juno",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#b7a78c",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": 235278446.8664878,
+          "y_km": -336265088.2716936,
+          "z_km": 66729084.36539524
+        },
+        "velocity_km_s": {
+          "x_km_s": 11.44235585636794,
+          "y_km_s": 12.80331884106499,
+          "z_km_s": -3.373026324082714
+        },
+        "distance_from_sun_km": 415791928.55383885,
+        "distance_from_earth_km": 268414220.2663646,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 3;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 102,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "vesta",
+      "slug": "vesta",
+      "name": "Vesta",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#d7c6a1",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": 356767901.4231209,
+          "y_km": 9468047.351311034,
+          "z_km": -43724117.00727978
+        },
+        "velocity_km_s": {
+          "x_km_s": 1.107427716015189,
+          "y_km_s": 18.99427966567197,
+          "z_km_s": -0.6986917464652436
+        },
+        "distance_from_sun_km": 359561924.86770713,
+        "distance_from_earth_km": 288597581.65968287,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 4;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 103,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "hygiea",
+      "slug": "hygiea",
+      "name": "Hygiea",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#8f8d86",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": -281225317.853009,
+          "y_km": 393246713.8695556,
+          "z_km": -12356912.62311086
+        },
+        "velocity_km_s": {
+          "x_km_s": -12.20639802959235,
+          "y_km_s": -10.83436044079551,
+          "z_km_s": -0.9598339983673205
+        },
+        "distance_from_sun_km": 483614878.45216805,
+        "distance_from_earth_km": 634823161.0809265,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 10;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 104,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "psyche",
+      "slug": "psyche",
+      "name": "Psyche",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#c59d7e",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": -262557534.6084866,
+          "y_km": 360797684.019024,
+          "z_km": -9798177.159557894
+        },
+        "velocity_km_s": {
+          "x_km_s": -15.01843157414683,
+          "y_km_s": -8.083031201288133,
+          "z_km_s": 0.7860226128007368
+        },
+        "distance_from_sun_km": 446326597.96255505,
+        "distance_from_earth_km": 597642311.5825238,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 16;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 105,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "lutetia",
+      "slug": "lutetia",
+      "name": "Lutetia",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#a99782",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": -10496892.62249815,
+          "y_km": -329101086.5559213,
+          "z_km": -2250367.676751986
+        },
+        "velocity_km_s": {
+          "x_km_s": 20.87577615992609,
+          "y_km_s": 2.172521200554548,
+          "z_km_s": -1.084812542226025
+        },
+        "distance_from_sun_km": 329276136.5202417,
+        "distance_from_earth_km": 241403308.25515708,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 21;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 106,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "ida",
+      "slug": "ida",
+      "name": "Ida",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#a98467",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": -332997303.8219109,
+          "y_km": 255135266.1702802,
+          "z_km": 143785.5472587496
+        },
+        "velocity_km_s": {
+          "x_km_s": -11.50623279178881,
+          "y_km_s": -13.79565637272282,
+          "z_km_s": -0.3538287512840963
+        },
+        "distance_from_sun_km": 419501166.94799,
+        "distance_from_earth_km": 569067627.9724445,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 243;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 107,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "mathilde",
+      "slug": "mathilde",
+      "name": "Mathilde",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#827b72",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": -237796808.262621,
+          "y_km": -311753972.2598242,
+          "z_km": 37092503.73629679
+        },
+        "velocity_km_s": {
+          "x_km_s": 17.08808709036083,
+          "y_km_s": -6.794957950326611,
+          "z_km_s": 0.7852004755885476
+        },
+        "distance_from_sun_km": 393844785.5095916,
+        "distance_from_earth_km": 392806420.404161,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 253;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 108,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "davida",
+      "slug": "davida",
+      "name": "Davida",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#7d7468",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": -454951813.6914892,
+          "y_km": -44597911.94402366,
+          "z_km": 127813375.7149715
+        },
+        "velocity_km_s": {
+          "x_km_s": -1.182071886903006,
+          "y_km_s": -16.5566339364273,
+          "z_km_s": 1.749227913213019
+        },
+        "distance_from_sun_km": 474664497.87465554,
+        "distance_from_earth_km": 573530750.0943455,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 511;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 109,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "interamnia",
+      "slug": "interamnia",
+      "name": "Interamnia",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#8c8173",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": -286199370.4106323,
+          "y_km": -404151059.0853573,
+          "z_km": -110065311.6023913
+        },
+        "velocity_km_s": {
+          "x_km_s": 12.66342689119236,
+          "y_km_s": -7.79028098724273,
+          "z_km_s": 3.457121155197663
+        },
+        "distance_from_sun_km": 507309107.942475,
+        "distance_from_earth_km": 495047263.4020255,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 704;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 110,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "gaspra",
+      "slug": "gaspra",
+      "name": "Gaspra",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#ad8361",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": -360315074.1029909,
+          "y_km": 89847186.70985705,
+          "z_km": -26611267.78000978
+        },
+        "velocity_km_s": {
+          "x_km_s": -6.301221859222766,
+          "y_km_s": -16.48488909966807,
+          "z_km_s": -0.08569612692140005
+        },
+        "distance_from_sun_km": 372300455.49042666,
+        "distance_from_earth_km": 504090806.5373367,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 951;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 111,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "itokawa",
+      "slug": "itokawa",
+      "name": "Itokawa",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#b79875",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": 94652474.68611254,
+          "y_km": 231264514.5948785,
+          "z_km": -164506.3549394011
+        },
+        "velocity_km_s": {
+          "x_km_s": -19.00160554046962,
+          "y_km_s": 5.551148159745005,
+          "z_km_s": 0.558347339121732
+        },
+        "distance_from_sun_km": 249884760.9146079,
+        "distance_from_earth_km": 345675763.89309734,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 25143;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 112,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "didymos",
+      "slug": "didymos",
+      "name": "Didymos",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#c28f68",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": 24588829.2676334,
+          "y_km": -252504936.396953,
+          "z_km": -5810112.970136657
+        },
+        "velocity_km_s": {
+          "x_km_s": 19.82350820127591,
+          "y_km_s": 10.58557060588233,
+          "z_km_s": -0.9460003675851536
+        },
+        "distance_from_sun_km": 253765858.3070383,
+        "distance_from_earth_km": 157381300.4859071,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 65803;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 113,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "apophis",
+      "slug": "apophis",
+      "name": "Apophis",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#d3996e",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": -151901948.7386515,
+          "y_km": -31954552.45101097,
+          "z_km": -1886086.811178636
+        },
+        "velocity_km_s": {
+          "x_km_s": 9.442277801098836,
+          "y_km_s": -25.61798513066182,
+          "z_km_s": 1.590651864471521
+        },
+        "distance_from_sun_km": 155238051.9602189,
+        "distance_from_earth_km": 264845799.497457,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 99942;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 114,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "bennu",
+      "slug": "bennu",
+      "name": "Bennu",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#776e64",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": -171895254.4413706,
+          "y_km": -79214988.56268959,
+          "z_km": -7743619.190047618
+        },
+        "velocity_km_s": {
+          "x_km_s": 6.61830826870973,
+          "y_km_s": -23.72917866139671,
+          "z_km_s": -2.530389947917419
+        },
+        "distance_from_sun_km": 189427971.9328987,
+        "distance_from_earth_km": 274056450.40861356,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 101955;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 115,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "ryugu",
+      "slug": "ryugu",
+      "name": "Ryugu",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#756b60",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": -130418565.0532418,
+          "y_km": -141136093.0744262,
+          "z_km": -8040148.017425396
+        },
+        "velocity_km_s": {
+          "x_km_s": 15.10282165028574,
+          "y_km_s": -20.06117760506239,
+          "z_km_s": 2.131020730151604
+        },
+        "distance_from_sun_km": 192335755.53963405,
+        "distance_from_earth_km": 231894832.73266494,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 162173;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 116,
+      "reference_parent": null,
+      "reference_only": true
+    },
+    {
+      "object_id": "eros",
+      "slug": "eros",
+      "name": "Eros",
+      "object_type": "small_body",
+      "radius_km": null,
+      "display_color_hex": "#d09265",
+      "source": {
+        "source_id": "ssv-horizons-fixed-asteroid-reference-v1",
+        "name": "JPL Horizons asteroid reference (not current)",
+        "provider": "NASA/JPL Solar System Dynamics",
+        "provider_url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "license_name": "NASA/JPL SSD public-domain data; citation and no endorsement; not SSV's code license",
+        "tier": "derived",
+        "badge_label": "Asteroid reference - not current",
+        "notes": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "data_quality": {
+        "label": "Asteroid reference - not current",
+        "tier": "derived",
+        "summary": "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+      },
+      "composition": null,
+      "state_vector": {
+        "epoch_utc": "2026-08-03T19:18:11Z",
+        "reference_frame": "Heliocentric ecliptic J2000 state vectors, ICRF, geometric, km and km/s",
+        "origin_body": "sun",
+        "position_km": {
+          "x_km": -108460762.858991,
+          "y_km": -200887114.6315613,
+          "z_km": -38780533.47006445
+        },
+        "velocity_km_s": {
+          "x_km_s": 17.37055020839697,
+          "y_km_s": -15.32729041307115,
+          "z_km_s": 1.095052733770761
+        },
+        "distance_from_sun_km": 231567052.23578575,
+        "distance_from_earth_km": 228814010.6766138,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "JPL Horizons small-body command 433;; fixed reference epoch",
+        "known_limitations": [
+          "Bundled JPL Horizons fixed-epoch asteroid reference, NOT a current position or orbital propagation. Scientific vector epoch is preserved; the simulation clock does not update this object. No remote sync has occurred in this desktop profile. The compatibility last_synced_at_utc field holds the reference epoch, not a new ingestion or retrieval time."
+        ],
+        "kernel_target": null
+      },
+      "last_synced_at_utc": "2026-08-03T19:18:11Z",
+      "sort_order": 117,
+      "reference_parent": null,
+      "reference_only": true
+    }
+  ]
+}

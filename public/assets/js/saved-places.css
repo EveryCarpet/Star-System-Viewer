@@ -1,0 +1,19 @@
+.saved-places { margin: 14px 0; font: inherit; }
+.saved-places > details { border: 1px solid var(--line, #45505e); border-radius: 7px; padding: 10px; }
+.saved-places summary { cursor: pointer; font-weight: bold; }
+.saved-places p { margin: 10px 0; font-size: .9rem; overflow-wrap: anywhere; }
+.saved-places .personal-key { color: #7ce8dc; }
+.saved-places label { display: block; margin: 10px 0; }
+.saved-places input:not([type="checkbox"]), .saved-places textarea { width: 100%; min-width: 0; box-sizing: border-box; font: inherit; color: inherit; background: #111822; border: 1px solid var(--line, #45505e); border-radius: 5px; padding: 7px; }
+.saved-places textarea { resize: vertical; }
+.saved-places .workspace-check { display: flex; align-items: baseline; gap: 8px; }
+.saved-places [hidden] { display: none !important; }
+.saved-places button { font: inherit; }
+.saved-places .workspace-actions { display: flex; flex-wrap: wrap; gap: 7px; }
+.saved-places .workspace-item { padding: 7px 0; display: flex; flex-wrap: wrap; gap: 6px; border-bottom: 1px solid var(--line, #45505e); }
+.saved-places .workspace-go { flex-basis: 100%; text-align: left; overflow-wrap: anywhere; }
+.saved-places .workspace-item[data-kind="surface_annotation"] .workspace-go { color: #7ce8dc; }
+.saved-places #workspaceList { max-height: 330px; overflow-y: auto; }
+.saved-places #workspaceEditor { border-block: 1px solid var(--line, #45505e); padding-block: 12px; }
+.saved-places #workspaceStatus { overflow-wrap: anywhere; }
+.saved-places :focus-visible { outline: 2px solid #7ce8dc; outline-offset: 2px; }

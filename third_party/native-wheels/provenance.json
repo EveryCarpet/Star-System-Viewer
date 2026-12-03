@@ -1,0 +1,645 @@
+{
+  "schema_version": 1,
+  "scope": "Native dependency bytes and already preserved notice bytes, not redistribution clearance",
+  "receipts": [
+    {
+      "schema_version": 1,
+      "package": "cffi",
+      "version": "2.1.1",
+      "index_url": "https://pypi.org/pypi/cffi/2.1.1/json",
+      "wheel": {
+        "filename": "cffi-2.1.1-cp312-cp312-win_amd64.whl",
+        "url": "https://files.pythonhosted.org/packages/d9/79/615cc094e2fb508cade7de88d3b4f6c4ec2bab695c97bce9153dc65aadf5/cffi-2.1.1-cp312-cp312-win_amd64.whl",
+        "size": 185919
+      },
+      "wheel_sha256": "f53e442b08449d42821fa4a4fba000095af9f62742a500f978a9f557ec44339a",
+      "native_files": [
+        {
+          "path": "_internal/_cffi_backend.cp312-win_amd64.pyd",
+          "wheel_member": "_cffi_backend.cp312-win_amd64.pyd",
+          "bytes": 181248,
+          "sha256": "9af5e4f68a41f26b726f2e9424f9d58a4f5666189f6a48be95f406b257102aec"
+        }
+      ],
+      "notice_files": [
+        {
+          "path": "python/cffi/cffi-2.1.1.dist-info/licenses/LICENSE",
+          "wheel_member": "cffi-2.1.1.dist-info/licenses/LICENSE",
+          "bytes": 1123,
+          "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+        }
+      ],
+      "evidence": "Exact matches to the wheel identified by the retrieved PyPI size/SHA-256.",
+      "limitations": "Not a reproducible build, publisher signature verification, vulnerability review or redistribution grant.",
+      "redistribution_status": "needs_review",
+      "index_sha256": "2255e530e3f80593a354e3d84a29966924d0e10309d1e3a6d50f845ab7d8df66",
+      "index_retrieved_at_utc": "2026-11-11T00:44:47.1818938Z",
+      "wheel_retrieved_at_utc": "2026-11-18T02:51:08.0891317Z"
+    },
+    {
+      "schema_version": 1,
+      "package": "clr-loader",
+      "version": "0.3.1",
+      "index_url": "https://pypi.org/pypi/clr-loader/0.3.1/json",
+      "wheel": {
+        "filename": "clr_loader-0.3.1-py3-none-any.whl",
+        "url": "https://files.pythonhosted.org/packages/5e/da/ec1a6e36624000b6df0dd61183c42342ee5814c073315e802cadaad04d2f/clr_loader-0.3.1-py3-none-any.whl",
+        "size": 55730
+      },
+      "wheel_sha256": "cbad189de20d202a7d621956b0fc38049e13c9bf7ca2923441eff725cd121aa1",
+      "native_files": [
+        {
+          "path": "_internal/clr_loader/ffi/dlls/amd64/ClrLoader.dll",
+          "wheel_member": "clr_loader/ffi/dlls/amd64/ClrLoader.dll",
+          "bytes": 10752,
+          "sha256": "07f62bcb1b70320f221ffb2cfc5ce6133815195f3e7cdb8d833222506188c2ac"
+        },
+        {
+          "path": "_internal/clr_loader/ffi/dlls/x86/ClrLoader.dll",
+          "wheel_member": "clr_loader/ffi/dlls/x86/ClrLoader.dll",
+          "bytes": 10752,
+          "sha256": "3128381d133f4ff746add70100cfef713ce2d78f2b12c02ec24ec453c5dfab0d"
+        }
+      ],
+      "notice_files": [
+        {
+          "path": "python/clr-loader/clr_loader-0.3.1.dist-info/licenses/LICENSE",
+          "wheel_member": "clr_loader-0.3.1.dist-info/licenses/LICENSE",
+          "bytes": 1079,
+          "sha256": "dd6bdca10cdc3b24c6b0b6cef5fd611b7feb6917f127833283ddcdb310d3b453"
+        }
+      ],
+      "evidence": "Exact matches to the wheel identified by the retrieved PyPI size/SHA-256.",
+      "limitations": "Not a reproducible build, publisher signature verification, vulnerability review or redistribution grant.",
+      "redistribution_status": "needs_review",
+      "index_sha256": "8bc1aecdecac264918b2c2bde6a29bb91c99a50e3df59a85c40f96b279db9765",
+      "index_retrieved_at_utc": "2026-11-18T02:51:02.6167709Z",
+      "wheel_retrieved_at_utc": "2026-11-18T02:51:08.4600221Z"
+    },
+    {
+      "schema_version": 1,
+      "package": "httptools",
+      "version": "0.8.0",
+      "index_url": "https://pypi.org/pypi/httptools/0.8.0/json",
+      "wheel": {
+        "filename": "httptools-0.8.0-cp312-cp312-win_amd64.whl",
+        "url": "https://files.pythonhosted.org/packages/05/0b/4240efeb672751ee5b9b380cb0e3fdc050bc05f68adc7a8aefc4fcd9a69a/httptools-0.8.0-cp312-cp312-win_amd64.whl",
+        "size": 90918
+      },
+      "wheel_sha256": "cd96f29b4bab1d42fa6e3d008711c75e0f79e94e06827330160e3a304227f150",
+      "native_files": [
+        {
+          "path": "_internal/httptools/parser/parser.cp312-win_amd64.pyd",
+          "wheel_member": "httptools/parser/parser.cp312-win_amd64.pyd",
+          "bytes": 124416,
+          "sha256": "04777205573d164d66030bc6d9dd9eaac35b9f73a8789a044c1423db01ee43ab"
+        },
+        {
+          "path": "_internal/httptools/parser/url_parser.cp312-win_amd64.pyd",
+          "wheel_member": "httptools/parser/url_parser.cp312-win_amd64.pyd",
+          "bytes": 52224,
+          "sha256": "1b75cea9e13cf0895e3bafdafee237eb361568c59ba3cb5ccfbd06fa2d8199c4"
+        }
+      ],
+      "notice_files": [
+        {
+          "path": "python/httptools/httptools-0.8.0.dist-info/licenses/LICENSE",
+          "wheel_member": "httptools-0.8.0.dist-info/licenses/LICENSE",
+          "bytes": 1114,
+          "sha256": "1c028b059d7a58e14ccda38cabced698c591fe614ffbe4f721430446e86c8d69"
+        },
+        {
+          "path": "python/httptools/httptools-0.8.0.dist-info/licenses/vendor/http-parser/LICENSE-MIT",
+          "wheel_member": "httptools-0.8.0.dist-info/licenses/vendor/http-parser/LICENSE-MIT",
+          "bytes": 1096,
+          "sha256": "5cd1b682c0ccbac0cb31b86a9a1104c3e2e7b1377a282b8169d2694b400db7c2"
+        },
+        {
+          "path": "python/httptools/httptools-0.8.0.dist-info/licenses/vendor/llhttp/LICENSE",
+          "wheel_member": "httptools-0.8.0.dist-info/licenses/vendor/llhttp/LICENSE",
+          "bytes": 1091,
+          "sha256": "279012e02a10acfd59a3f2d8f13a497332535d871c2b27c89988985b06a3a438"
+        }
+      ],
+      "evidence": "Exact matches to the wheel identified by the retrieved PyPI size/SHA-256.",
+      "limitations": "Not a reproducible build, publisher signature verification, vulnerability review or redistribution grant.",
+      "redistribution_status": "needs_review",
+      "index_sha256": "e698f95358eb28b7cf1d1c0d33362c65e7aca3ca4613fecfc997362b7a8e6b78",
+      "index_retrieved_at_utc": "2026-11-11T00:44:47.5594972Z",
+      "wheel_retrieved_at_utc": "2026-11-18T02:51:08.7679768Z"
+    },
+    {
+      "schema_version": 1,
+      "package": "numpy",
+      "version": "2.5.2",
+      "index_url": "https://pypi.org/pypi/numpy/2.5.2/json",
+      "wheel": {
+        "filename": "numpy-2.5.2-cp312-cp312-win_amd64.whl",
+        "url": "https://files.pythonhosted.org/packages/7f/b9/87fea2769fe1c47c1b5b01d8310772c9d1a85d485de7cf386ef7a3332b02/numpy-2.5.2-cp312-cp312-win_amd64.whl",
+        "size": 12464674
+      },
+      "wheel_sha256": "28ac63476ec7651484215ee7fa15a1f78b57c14621f01e392afe17b9a1390ce4",
+      "native_files": [
+        {
+          "path": "_internal/numpy.libs/libscipy_openblas64_-327b2e0bcffce2882e0dc04cdeb4eaa6.dll",
+          "wheel_member": "numpy.libs/libscipy_openblas64_-327b2e0bcffce2882e0dc04cdeb4eaa6.dll",
+          "bytes": 20495360,
+          "sha256": "327b2e0bcffce2882e0dc04cdeb4eaa6382ed4dba29871b6176fa157782f484a"
+        },
+        {
+          "path": "_internal/numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+          "wheel_member": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+          "bytes": 575056,
+          "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+        },
+        {
+          "path": "_internal/numpy/_core/_multiarray_tests.cp312-win_amd64.pyd",
+          "wheel_member": "numpy/_core/_multiarray_tests.cp312-win_amd64.pyd",
+          "bytes": 65536,
+          "sha256": "47ff40012ce4bbb2c2b4f698fa60f0551d35d817a39316d022aefaaa48e1987e"
+        },
+        {
+          "path": "_internal/numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+          "wheel_member": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+          "bytes": 3849216,
+          "sha256": "63169915c2d78aba0984bd5e235a92936c319d228c35919a41758b20cd8683c1"
+        },
+        {
+          "path": "_internal/numpy/fft/_pocketfft_umath.cp312-win_amd64.pyd",
+          "wheel_member": "numpy/fft/_pocketfft_umath.cp312-win_amd64.pyd",
+          "bytes": 276480,
+          "sha256": "440a855aba8838cd5c4e22b2618cd9f691aea11130261a9318cc48050e76720e"
+        },
+        {
+          "path": "_internal/numpy/linalg/_umath_linalg.cp312-win_amd64.pyd",
+          "wheel_member": "numpy/linalg/_umath_linalg.cp312-win_amd64.pyd",
+          "bytes": 112128,
+          "sha256": "26315b00a500ebfa5723776853ba651e3cae05c22144f41305ba0cf3b29b9542"
+        },
+        {
+          "path": "_internal/numpy/random/_bounded_integers.cp312-win_amd64.pyd",
+          "wheel_member": "numpy/random/_bounded_integers.cp312-win_amd64.pyd",
+          "bytes": 207360,
+          "sha256": "b15875ad2ded03fc5f555bf8d4781b526a070e9aed72b775499b875a9a6d4965"
+        },
+        {
+          "path": "_internal/numpy/random/_common.cp312-win_amd64.pyd",
+          "wheel_member": "numpy/random/_common.cp312-win_amd64.pyd",
+          "bytes": 167424,
+          "sha256": "eaf315793a49b211515951203a1a0e2d511af930e024b6c93dee7b3e5ab2aed3"
+        },
+        {
+          "path": "_internal/numpy/random/_generator.cp312-win_amd64.pyd",
+          "wheel_member": "numpy/random/_generator.cp312-win_amd64.pyd",
+          "bytes": 587776,
+          "sha256": "f39f29e88e2aacc3b280d4c8a44a189a48722b1c7414de516d6d1c4d13b13495"
+        },
+        {
+          "path": "_internal/numpy/random/_mt19937.cp312-win_amd64.pyd",
+          "wheel_member": "numpy/random/_mt19937.cp312-win_amd64.pyd",
+          "bytes": 89088,
+          "sha256": "d202ea26fd003eb916a640b2e931b20512f65aad0315f4f31d4e65c9d0e5f58e"
+        },
+        {
+          "path": "_internal/numpy/random/_pcg64.cp312-win_amd64.pyd",
+          "wheel_member": "numpy/random/_pcg64.cp312-win_amd64.pyd",
+          "bytes": 100864,
+          "sha256": "c21833f36728e5aa2db7b5c2fb290f6e62143c0167a317126b4c7a31380d4917"
+        },
+        {
+          "path": "_internal/numpy/random/_philox.cp312-win_amd64.pyd",
+          "wheel_member": "numpy/random/_philox.cp312-win_amd64.pyd",
+          "bytes": 85504,
+          "sha256": "e482e082620a583b6a0d01171147f6ff7cdee3b1d8f6d15e277ad6efbf14ee40"
+        },
+        {
+          "path": "_internal/numpy/random/_sfc64.cp312-win_amd64.pyd",
+          "wheel_member": "numpy/random/_sfc64.cp312-win_amd64.pyd",
+          "bytes": 62464,
+          "sha256": "ebf00341da63fc784cc5e71e1497293cd3be45e921c88d002ed7340c019ebada"
+        },
+        {
+          "path": "_internal/numpy/random/bit_generator.cp312-win_amd64.pyd",
+          "wheel_member": "numpy/random/bit_generator.cp312-win_amd64.pyd",
+          "bytes": 165888,
+          "sha256": "1c05dbf7c50d6a885e8f35fe360377368d12f4718ec0feb6125c71b8d16c20ea"
+        },
+        {
+          "path": "_internal/numpy/random/mtrand.cp312-win_amd64.pyd",
+          "wheel_member": "numpy/random/mtrand.cp312-win_amd64.pyd",
+          "bytes": 492544,
+          "sha256": "fa7cbd1e1aa591b3b7ea291d63aa5c49ed37383ea7655d96a2ff44c4f2e90fc3"
+        }
+      ],
+      "notice_files": [
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/LICENSE.txt",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/LICENSE.txt",
+          "bytes": 45831,
+          "sha256": "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "bytes": 1039,
+          "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "bytes": 704,
+          "sha256": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+          "bytes": 21155,
+          "sha256": "d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+          "bytes": 1441,
+          "sha256": "b0fd592d4ead563148e3977e7b589169d46a5ef2ff133c755a81af880a3fc919"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "bytes": 1542,
+          "sha256": "a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+          "bytes": 1573,
+          "sha256": "585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+          "bytes": 1523,
+          "sha256": "8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+          "bytes": 2314,
+          "sha256": "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/ma/LICENSE",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/ma/LICENSE",
+          "bytes": 1616,
+          "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/random/LICENSE.md",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/random/LICENSE.md",
+          "bytes": 3582,
+          "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+          "bytes": 2805,
+          "sha256": "cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+          "bytes": 2986,
+          "sha256": "92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+          "bytes": 1176,
+          "sha256": "41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+          "bytes": 1540,
+          "sha256": "322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+          "bytes": 1253,
+          "sha256": "28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59"
+        },
+        {
+          "path": "python/numpy/numpy-2.5.2.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+          "wheel_member": "numpy-2.5.2.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+          "bytes": 340,
+          "sha256": "454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763"
+        },
+        {
+          "path": "python/numpy/numpy/_core/include/numpy/random/LICENSE.txt",
+          "wheel_member": "numpy/_core/include/numpy/random/LICENSE.txt",
+          "bytes": 1039,
+          "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150"
+        },
+        {
+          "path": "python/numpy/numpy/ma/LICENSE",
+          "wheel_member": "numpy/ma/LICENSE",
+          "bytes": 1616,
+          "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7"
+        },
+        {
+          "path": "python/numpy/numpy/random/LICENSE.md",
+          "wheel_member": "numpy/random/LICENSE.md",
+          "bytes": 3582,
+          "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a"
+        }
+      ],
+      "evidence": "Exact matches to the wheel identified by the retrieved PyPI size/SHA-256.",
+      "limitations": "Not a reproducible build, publisher signature verification, vulnerability review or redistribution grant.",
+      "redistribution_status": "needs_review",
+      "index_sha256": "2fc2c745dba5fba6f4eee4e1f8f0105e51a4affd8d1cd4466a142ac3d51866a5",
+      "index_retrieved_at_utc": "2026-11-11T00:41:57.1347246Z",
+      "wheel_retrieved_at_utc": "2026-11-11T00:42:20.9008351Z"
+    },
+    {
+      "schema_version": 1,
+      "package": "pydantic-core",
+      "version": "2.46.5",
+      "index_url": "https://pypi.org/pypi/pydantic-core/2.46.5/json",
+      "wheel": {
+        "filename": "pydantic_core-2.46.5-cp312-cp312-win_amd64.whl",
+        "url": "https://files.pythonhosted.org/packages/cf/c9/4c19f41b84cf6b622a72fbeed7665b25d47a187d68d47d0d430c07f23268/pydantic_core-2.46.5-cp312-cp312-win_amd64.whl",
+        "size": 2043140
+      },
+      "wheel_sha256": "5e81740c09e310f5aa5cbd3e434a01c154d4bef93241c7877b39f211d2b78ba8",
+      "native_files": [
+        {
+          "path": "_internal/pydantic_core/_pydantic_core.cp312-win_amd64.pyd",
+          "wheel_member": "pydantic_core/_pydantic_core.cp312-win_amd64.pyd",
+          "bytes": 5157888,
+          "sha256": "28fd1266fb9946fe61775505a13c0bf803f6932b51b306a0032687393d9a558b"
+        }
+      ],
+      "notice_files": [
+        {
+          "path": "python/pydantic-core/pydantic_core-2.46.5.dist-info/licenses/LICENSE",
+          "wheel_member": "pydantic_core-2.46.5.dist-info/licenses/LICENSE",
+          "bytes": 1101,
+          "sha256": "fbe7f615f18d135c07000e5a86325db27f42c7729699ef166ac1f7a3f4586bf4"
+        }
+      ],
+      "evidence": "Exact matches to the wheel identified by the retrieved PyPI size/SHA-256.",
+      "limitations": "Not a reproducible build, publisher signature verification, vulnerability review or redistribution grant.",
+      "redistribution_status": "needs_review",
+      "index_sha256": "885ed4163b1513b78f80096868903fafaf54b6bfaeb1c35d4c6f42e12d779afb",
+      "index_retrieved_at_utc": "2026-11-18T02:51:02.7287653Z",
+      "wheel_retrieved_at_utc": "2026-11-18T02:51:09.1807035Z"
+    },
+    {
+      "schema_version": 1,
+      "package": "pythonnet",
+      "version": "3.2.1",
+      "index_url": "https://pypi.org/pypi/pythonnet/3.2.1/json",
+      "wheel": {
+        "filename": "pythonnet-3.2.1-cp311.cp312.cp313.cp314.cp315-none-any.whl",
+        "url": "https://files.pythonhosted.org/packages/d8/dc/c96a542079a69d3d091e91808fc8aaf9a0d5e2f8e73a63560e4379134bb6/pythonnet-3.2.1-cp311.cp312.cp313.cp314.cp315-none-any.whl",
+        "size": 222572
+      },
+      "wheel_sha256": "dd5668b74b0c903d9a24e1ba86f728fc490f8e919d56b3c24bf06739b9ee2b7f",
+      "native_files": [
+        {
+          "path": "_internal/pythonnet/runtime/Python.Runtime.dll",
+          "wheel_member": "pythonnet/runtime/Python.Runtime.dll",
+          "bytes": 451584,
+          "sha256": "2ebd4492e28442ef1f1af587afe5b3a090c2ebfa220758ded4f1450f2a27f13a"
+        }
+      ],
+      "notice_files": [
+        {
+          "path": "python/pythonnet/pythonnet-3.2.1.dist-info/licenses/AUTHORS.md",
+          "wheel_member": "pythonnet-3.2.1.dist-info/licenses/AUTHORS.md",
+          "bytes": 5096,
+          "sha256": "65a13631f078bed51e9a4033dea257e57a7f23097f3003b1ce1ba1c8a9136c93"
+        },
+        {
+          "path": "python/pythonnet/pythonnet-3.2.1.dist-info/licenses/LICENSE",
+          "wheel_member": "pythonnet-3.2.1.dist-info/licenses/LICENSE",
+          "bytes": 1104,
+          "sha256": "e1dc3a6ff017a6800dc27a7220500f512b95fbcd996d38ebbbff85c693245369"
+        }
+      ],
+      "evidence": "Exact matches to the wheel identified by the retrieved PyPI size/SHA-256.",
+      "limitations": "Not a reproducible build, publisher signature verification, vulnerability review or redistribution grant.",
+      "redistribution_status": "needs_review",
+      "index_sha256": "704ef5ad77493ab31e3bca9004671723251b12d33acf6090628334bb930ae36a",
+      "index_retrieved_at_utc": "2026-11-11T00:44:49.4712603Z",
+      "wheel_retrieved_at_utc": "2026-11-18T02:51:09.8985334Z"
+    },
+    {
+      "schema_version": 1,
+      "package": "pywebview",
+      "version": "6.2.1",
+      "index_url": "https://pypi.org/pypi/pywebview/6.2.1/json",
+      "wheel": {
+        "filename": "pywebview-6.2.1-py3-none-any.whl",
+        "url": "https://files.pythonhosted.org/packages/3d/25/9491695c22c4842c5b3903b4dc172e0eecf67a27c0af34a71512c9b76a0a/pywebview-6.2.1-py3-none-any.whl",
+        "size": 525463
+      },
+      "wheel_sha256": "9d07275f53894ab4d5e2e0e996227193e7187dec276d9b624dccbce029216b46",
+      "native_files": [
+        {
+          "path": "_internal/webview/lib/Microsoft.Web.WebView2.Core.dll",
+          "wheel_member": "webview/lib/Microsoft.Web.WebView2.Core.dll",
+          "bytes": 649800,
+          "sha256": "8219a3135436c147f8eb02fb831e99596103eebc18b6d7b794ca93f4c67018a2"
+        },
+        {
+          "path": "_internal/webview/lib/Microsoft.Web.WebView2.WinForms.dll",
+          "wheel_member": "webview/lib/Microsoft.Web.WebView2.WinForms.dll",
+          "bytes": 39016,
+          "sha256": "c48f8d729dc531288d2c53a6241effe7922ed1b947850b2442008a945c098c48"
+        },
+        {
+          "path": "_internal/webview/lib/WebBrowserInterop.x64.dll",
+          "wheel_member": "webview/lib/WebBrowserInterop.x64.dll",
+          "bytes": 7168,
+          "sha256": "f6a646470f0e1058224a52e8e2e217501dca46939b30bfc9a5dd4dcdd43f088d"
+        },
+        {
+          "path": "_internal/webview/lib/WebBrowserInterop.x86.dll",
+          "wheel_member": "webview/lib/WebBrowserInterop.x86.dll",
+          "bytes": 7168,
+          "sha256": "4e527297fbea7c5a0419f3a6af307c2681787beb0bf0ef3fea849a7fd85a08dc"
+        },
+        {
+          "path": "_internal/webview/lib/runtimes/win-arm64/native/WebView2Loader.dll",
+          "wheel_member": "webview/lib/runtimes/win-arm64/native/WebView2Loader.dll",
+          "bytes": 147016,
+          "sha256": "0937030efc718f3da77c5e0978fb5046e381d0bb7b01acaad31a535a1b588a33"
+        },
+        {
+          "path": "_internal/webview/lib/runtimes/win-x64/native/WebView2Loader.dll",
+          "wheel_member": "webview/lib/runtimes/win-x64/native/WebView2Loader.dll",
+          "bytes": 161864,
+          "sha256": "eb5335edeaa6f2122c044e82aab2351dc8c9b4e0fe5e578c71922fb61be285e7"
+        },
+        {
+          "path": "_internal/webview/lib/runtimes/win-x86/native/WebView2Loader.dll",
+          "wheel_member": "webview/lib/runtimes/win-x86/native/WebView2Loader.dll",
+          "bytes": 121928,
+          "sha256": "04814b2c59314c6452d61b821a4a3a5c5f8e8577b55b985f6a7a4b59f8907ec5"
+        }
+      ],
+      "notice_files": [
+        {
+          "path": "python/pywebview/pywebview-6.2.1.dist-info/licenses/LICENSE",
+          "wheel_member": "pywebview-6.2.1.dist-info/licenses/LICENSE",
+          "bytes": 1518,
+          "sha256": "4a988dd3598832cd3653de20dc33cb677d0fb53ab5551c879ca31280ae653675"
+        }
+      ],
+      "evidence": "Exact matches to the wheel identified by the retrieved PyPI size/SHA-256.",
+      "limitations": "Not a reproducible build, publisher signature verification, vulnerability review or redistribution grant.",
+      "redistribution_status": "needs_review",
+      "index_sha256": "8c6ca2284dc2b5167b4cb80d1c1bec0ea5c518f7dc00dce0c53582252f1f5eae",
+      "index_retrieved_at_utc": "2026-11-11T00:41:57.3061826Z",
+      "wheel_retrieved_at_utc": "2026-11-11T00:42:21.1810162Z"
+    },
+    {
+      "schema_version": 1,
+      "package": "pyyaml",
+      "version": "6.0.3",
+      "index_url": "https://pypi.org/pypi/pyyaml/6.0.3/json",
+      "wheel": {
+        "filename": "pyyaml-6.0.3-cp312-cp312-win_amd64.whl",
+        "url": "https://files.pythonhosted.org/packages/86/bf/899e81e4cce32febab4fb42bb97dcdf66bc135272882d1987881a4b519e9/pyyaml-6.0.3-cp312-cp312-win_amd64.whl",
+        "size": 154003
+      },
+      "wheel_sha256": "5fcd34e47f6e0b794d17de1b4ff496c00986e1c83f7ab2fb8fcfe9616ff7477b",
+      "native_files": [
+        {
+          "path": "_internal/yaml/_yaml.cp312-win_amd64.pyd",
+          "wheel_member": "yaml/_yaml.cp312-win_amd64.pyd",
+          "bytes": 253952,
+          "sha256": "4fd0e84f50261ed0886cffcdd8008b055af3352546e649c3d741b50eae1f9b5f"
+        }
+      ],
+      "notice_files": [
+        {
+          "path": "python/pyyaml/pyyaml-6.0.3.dist-info/licenses/LICENSE",
+          "wheel_member": "pyyaml-6.0.3.dist-info/licenses/LICENSE",
+          "bytes": 1101,
+          "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+        }
+      ],
+      "evidence": "Exact matches to the wheel identified by the retrieved PyPI size/SHA-256.",
+      "limitations": "Not a reproducible build, publisher signature verification, vulnerability review or redistribution grant.",
+      "redistribution_status": "needs_review",
+      "index_sha256": "c3f35597bc2f08cc990c2a5fe57bef6687b3a3d7c61d8b0ba4cc067777eb1def",
+      "index_retrieved_at_utc": "2026-11-11T00:44:49.5720443Z",
+      "wheel_retrieved_at_utc": "2026-11-18T02:51:09.5521038Z"
+    },
+    {
+      "schema_version": 1,
+      "package": "sgp4",
+      "version": "2.27",
+      "index_url": "https://pypi.org/pypi/sgp4/2.27/json",
+      "wheel": {
+        "filename": "sgp4-2.27-cp311-abi3-win_amd64.whl",
+        "url": "https://files.pythonhosted.org/packages/d5/b5/6e76ddece37a130c1c4c33a0ca2ae381c7aad733ca8e3d9b451594711fc0/sgp4-2.27-cp311-abi3-win_amd64.whl",
+        "size": 148879
+      },
+      "wheel_sha256": "827c63feb60987ad177c2c80f3a927e721ead2f444d6560cd2a4337ca90d2490",
+      "native_files": [
+        {
+          "path": "_internal/sgp4/vallado_cpp.pyd",
+          "wheel_member": "sgp4/vallado_cpp.pyd",
+          "bytes": 51200,
+          "sha256": "2f55d5b9c08490d28ff2c53cecab8122e38644d4757f6dfb428713fdefe720f6"
+        }
+      ],
+      "notice_files": [
+        {
+          "path": "python/sgp4/sgp4-2.27.dist-info/licenses/LICENSE",
+          "wheel_member": "sgp4-2.27.dist-info/licenses/LICENSE",
+          "bytes": 1094,
+          "sha256": "bef1d2d6e24eca3db2345fadcbd0f454d1b9a2632f266d97c20fd0db4a813ad5"
+        }
+      ],
+      "evidence": "Exact matches to the wheel identified by the retrieved PyPI size/SHA-256.",
+      "limitations": "Not a reproducible build, publisher signature verification, vulnerability review or redistribution grant.",
+      "redistribution_status": "needs_review",
+      "index_sha256": "5dacc693e69672eec4f296a227ea94036dd24e3b50143445d06f346a52173404",
+      "index_retrieved_at_utc": "2026-11-11T00:44:49.7711558Z",
+      "wheel_retrieved_at_utc": "2026-11-18T02:51:10.238185Z"
+    },
+    {
+      "schema_version": 1,
+      "package": "watchfiles",
+      "version": "1.2.0",
+      "index_url": "https://pypi.org/pypi/watchfiles/1.2.0/json",
+      "wheel": {
+        "filename": "watchfiles-1.2.0-cp312-cp312-win_amd64.whl",
+        "url": "https://files.pythonhosted.org/packages/1c/e6/9d42569c0102645cc8cea5d8c7d8a1e9d4ada2cb7f05f75e554b8aa2202a/watchfiles-1.2.0-cp312-cp312-win_amd64.whl",
+        "size": 288718
+      },
+      "wheel_sha256": "f155b3a1b2a5fc89cdc70d47ee5d54e3b75e88efa34982028a35daef9ba00379",
+      "native_files": [
+        {
+          "path": "_internal/watchfiles/_rust_notify.cp312-win_amd64.pyd",
+          "wheel_member": "watchfiles/_rust_notify.cp312-win_amd64.pyd",
+          "bytes": 636416,
+          "sha256": "51ea9b485458e0469a67250c64f9dda9a86c9a670ce67182cfd36dc991d286d5"
+        }
+      ],
+      "notice_files": [
+        {
+          "path": "python/watchfiles/watchfiles-1.2.0.dist-info/licenses/LICENSE",
+          "wheel_member": "watchfiles-1.2.0.dist-info/licenses/LICENSE",
+          "bytes": 1112,
+          "sha256": "2d40a03346bded8daa4bd22d23825a6f2568a0820fbef76ac05bae534421e189"
+        }
+      ],
+      "evidence": "Exact matches to the wheel identified by the retrieved PyPI size/SHA-256.",
+      "limitations": "Not a reproducible build, publisher signature verification, vulnerability review or redistribution grant.",
+      "redistribution_status": "needs_review",
+      "index_sha256": "178ddabbac1b454edc3c93620546cf25dfa9efbdadb28e63b912688963d1b068",
+      "index_retrieved_at_utc": "2026-11-11T00:44:49.8964731Z",
+      "wheel_retrieved_at_utc": "2026-11-18T02:51:10.594814Z"
+    },
+    {
+      "schema_version": 1,
+      "package": "websockets",
+      "version": "17.1",
+      "index_url": "https://pypi.org/pypi/websockets/17.1/json",
+      "wheel": {
+        "filename": "websockets-17.1-cp312-cp312-win_amd64.whl",
+        "url": "https://files.pythonhosted.org/packages/50/23/493ecfdaf32898e5ea24dc900e33e5e317f9662d5d9ab2d44b2e111b4e1c/websockets-17.1-cp312-cp312-win_amd64.whl",
+        "size": 217786
+      },
+      "wheel_sha256": "617243e19a0992095956f406ee9cd3bc4ba92862d83cb1d83bb59ce574412bec",
+      "native_files": [
+        {
+          "path": "_internal/websockets/speedups.cp312-win_amd64.pyd",
+          "wheel_member": "websockets/speedups.cp312-win_amd64.pyd",
+          "bytes": 11264,
+          "sha256": "1347a3c6c5adafc0cacfcd9d07381a37c78959e4f7cf21199a796e5585a5313a"
+        }
+      ],
+      "notice_files": [
+        {
+          "path": "python/websockets/websockets-17.1.dist-info/licenses/LICENSE",
+          "wheel_member": "websockets-17.1.dist-info/licenses/LICENSE",
+          "bytes": 1538,
+          "sha256": "0f44514998aca209d3482d10204a8adf2aa4296ff157a36a5c0922f2280632d3"
+        }
+      ],
+      "evidence": "Exact matches to the wheel identified by the retrieved PyPI size/SHA-256.",
+      "limitations": "Not a reproducible build, publisher signature verification, vulnerability review or redistribution grant.",
+      "redistribution_status": "needs_review",
+      "index_sha256": "0fd53793b15f1fdf9a9e90a4c5199bf8a0adde13f728743d9d543b7e2fd0d223",
+      "index_retrieved_at_utc": "2026-11-11T00:44:49.9925377Z",
+      "wheel_retrieved_at_utc": "2026-11-18T02:51:10.9392873Z"
+    }
+  ],
+  "review_date": "2026-11-17"
+}

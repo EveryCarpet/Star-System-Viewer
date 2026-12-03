@@ -1,0 +1,31 @@
+:root { color-scheme: dark; font-family: "Times New Roman", Times, serif; background: #000; color: #e5e3dc; --line: #343e44; --gold: #edc568; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid var(--line); }
+h1 { font-weight: normal; font-size: clamp(26px, 3vw, 38px); margin: 16px 0 8px; }
+h2 { font-size: 23px; margin-top: 0; }
+a { color: var(--gold); }
+p, label, figcaption, footer { line-height: 1.45; }
+button, input, select { font: inherit; font-size: 16px; border: 1px solid #56616a; border-radius: 4px; padding: 9px 12px; background: #13191d; color: inherit; min-width: 0; }
+button { cursor: pointer; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button:hover:not(:disabled), button[aria-pressed="true"] { border-color: var(--gold); background: #29271f; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+label { display: grid; gap: 4px; margin: 9px 0; }
+main { display: grid; grid-template-columns: minmax(280px, 380px) minmax(0, 1fr); gap: 26px; margin: 28px 0; }
+section { min-width: 0; }
+.filter-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.check { display: flex; align-items: baseline; gap: 9px; }
+.muted, figcaption, footer { color: #a8b3b9; font-size: 14px; }
+#status, #message { padding: 12px; background: #141a1e; border-left: 3px solid var(--gold); overflow-wrap: anywhere; }
+#results { display: grid; gap: 5px; max-height: 65vh; overflow-y: auto; }
+#results button { text-align: left; overflow-wrap: anywhere; }
+#results small { display: block; color: #a8b3b9; margin-top: 4px; }
+nav, .actions { display: flex; align-items: end; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+figure { margin: 14px 0; }
+canvas { width: 100%; height: 420px; background: radial-gradient(ellipse, #080f15, #000 70%); border: 1px solid var(--line); touch-action: none; }
+dl { display: grid; grid-template-columns: minmax(140px, 1fr) 3fr; gap: 8px 12px; }
+dt { color: #a8b3b9; } dd { margin: 0; overflow-wrap: anywhere; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; }
+footer { border-top: 1px solid var(--line); padding-top: 18px; }
+@media (max-width: 800px) { body { padding: 14px; } main { grid-template-columns: minmax(0,1fr); } #results { max-height: 350px; } canvas { height: 320px; } header { align-items: start; } }

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title data-i18n="">About and Credits | Star System Viewer</title>
+  <link rel="stylesheet" href="/assets/info/info.css">
+  <link rel="stylesheet" href="/assets/js/i18n.css">
+</head>
+<body>
+<main>
+  <nav aria-label="Pages" data-i18n-attrs="aria-label"><a href="/viewer" data-i18n="">Viewer</a> | <a href="/catalog" data-i18n="">Public object catalog</a> | <a href="#credits" data-i18n="">Credits</a> | <a href="#report-bug" data-i18n="">Report a bug</a></nav>
+  <h1 data-i18n="">Star System Viewer</h1>
+  <p class="lead" data-i18n="">A civilian atlas for exploring the Solar System and humanity's publicly documented presence in space.</p>
+  <section aria-labelledby="about">
+    <h2 id="about" data-i18n="">What this is</h2>
+    <p data-i18n="">SSV connects a navigable Solar System, named lunar features and a searchable public artificial-object catalog. Its aim is to make space understandable without hiding where its information comes from.</p>
+    <p data-i18n="">Saved places lets you keep private lunar pins, notes and bookmarks in this browser using IndexedDB, with JSON export/import for backups. Different browser profiles and site addresses have separate libraries. Server backups do not include your private saved places.</p>
+    <p data-i18n="">This is an evolving exploration prototype, not a spacecraft navigation, collision-avoidance or mission-planning service. It is not an operational GPS network. Public catalog coverage is not a complete census of objects in space, and missing positions are never filled with invented coordinates.</p>
+  </section>
+  <section aria-labelledby="data">
+    <h2 id="data" data-i18n="">Reading the data</h2>
+    <dl>
+      <dt data-i18n="">Calculated states</dt><dd data-i18n="">The default clock uses the NASA/JPL approximate model. DE440s requires explicit development opt-in; shadow comparisons do not change displayed positions. The badge identifies the model actually used. Evaluation UTC is a calculation time, not a live measurement.</dd>
+      <dt data-i18n="">Scientific limits</dt><dd data-i18n="">In the approximate model, Earth means the Earth-Moon barycenter, not Earth's center; the Moon remains cached. Opt-in DE440s can supply separate Earth and Moon centers. Requests containing unsupported physical centers fall back together; system barycenters are not substituted for physical centers.</dd>
+      <dt data-i18n="">Satellite estimates</dt><dd data-i18n="">The public catalog uses locally cached CelesTrak orbital elements and SGP4. Positions more than seven days from the element epoch are currently refused; closer does not guarantee accuracy. Missing elements, decayed objects and withheld data can leave a record without a point.</dd>
+      <dt data-i18n="">Time and units</dt><dd data-i18n="">Controls show UTC. The approximate model uses JD(UTC) directly; DE440s uses converted two-part JD(TDB). Positions are kilometers; velocities, when available, are kilometers per second. Solar System states are heliocentric J2000 ecliptic; satellite inspection is Earth-centered TEME. Do not mix these frames.</dd>
+      <dt data-i18n="">Visual simplifications</dt><dd data-i18n="">Distances are linear within each view; markers, body dots and labels are enlarged for legibility. The Moon has NASA-derived surface imagery on a sphere, not measured terrain displacement or a precise lunar orientation model.</dd>
+      <dt data-i18n="">Offline use</dt><dd data-i18n="">A locally installed planetary ephemeris can calculate dates inside its supported interval without downloading a position every time. Satellite elements and cached snapshots have separate age limitations. The public website requires its server; a fully packaged offline installer is not available yet.</dd>
+    </dl>
+  </section>
+  <section aria-labelledby="credits">
+    <h2 id="credits" data-i18n="">Credits and sources</h2>
+    <ul>
+      <li data-i18n="">Planetary calculations and supplemental vectors: <a href="https://ssd.jpl.nasa.gov/planets/eph_export.html" data-i18n="">NASA/JPL Development Ephemerides</a>, <a href="https://ssd.jpl.nasa.gov/planets/approx_pos.html" data-i18n="">JPL approximate planetary positions</a> and <a href="https://ssd.jpl.nasa.gov/horizons/" data-i18n="">JPL Horizons</a>. Selected small-body metadata uses <a href="https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html" data-i18n="">JPL SBDB</a>. Individual records identify additional sources.</li>
+      <li data-i18n="">Moon texture: <strong data-i18n="">NASA's Scientific Visualization Studio</strong>, <a href="https://svs.gsfc.nasa.gov/4720/" data-i18n="">CGI Moon Kit, ID 4720</a>. Visualization by Ernie Wright; based on LRO instrument-team data. SSV uses an optimized derivative. This imagery is a visualization product, not a substitute for scientific source imagery or elevation measurements.</li>
+      <li data-i18n="">Official lunar names: <a href="https://planetarynames.wr.usgs.gov/GIS_Downloads" data-i18n="">USGS/IAU Gazetteer of Planetary Nomenclature</a>. Names are separate from imagery and are not invented by SSV.</li>
+      <li data-i18n="">Public artificial-object records and orbital elements: <a href="https://celestrak.org/satcat/" data-i18n="">CelesTrak SATCAT</a> and <a href="https://celestrak.org/NORAD/documentation/gp-data-formats.php" data-i18n="">GP / OMM data</a>, subject to the provider's <a href="https://celestrak.org/usage-policy.php" data-i18n="">usage policy</a>.</li>
+      <li id="stellar-source-credits" data-i18n-skip="" translate="no"><bdi dir="ltr">Alpha Centauri / Proxima: <a href="https://simbad.cds.unistra.fr/simbad/">CDS/SIMBAD</a> (<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>); <a href="https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html">NASA Exoplanet Archive</a> (Caltech/IPAC); <a href="https://www.cosmos.esa.int/web/gaia/dr3-papers">ESA/Gaia/DPAC</a>.</bdi></li>
+      <li data-i18n="">Software foundations include Python, FastAPI, SQLite, Skyfield, jplephem, NumPy and SGP4. The secondary frontend uses React, TypeScript, Three.js and Vite. Their respective licenses apply; this acknowledgment does not replace required license notices.</li>
+    </ul>
+    <p data-i18n="">Developed with AI assistance from OpenAI Codex and ChatGPT, under human project direction. AI assistance is a development credit, not an astronomical data source.</p>
+    <p data-i18n="">SSV is independent and is not affiliated with or endorsed by OpenAI or the data providers named here. Source attribution does not grant rights to every linked asset; redistribution terms and bundled software notices must be reviewed for each release.</p>
+  </section>
+  <section aria-labelledby="report-bug">
+    <h2 id="report-bug" data-i18n="">Report a bug</h2>
+    <p data-i18n=""><strong data-i18n="">No reporting address is configured yet.</strong> Prepare and download a report below for later sharing. Nothing is submitted or sent to anyone. Drafts are not saved when you close this page.</p>
+    <p data-i18n="">Only the text you enter and the report creation time are included. No automatic screenshots, search history, private annotations, browser identifiers or logs are attached. Remove any secrets or personal information before sharing.</p>
+    <noscript data-i18n="">JavaScript is needed for the local report exporter. You can still write down what happened, how to repeat it, and what you expected.</noscript>
+    <fieldset id="reportFields">
+      <legend data-i18n="">Local report draft</legend>
+      <label for="reportSummary" data-i18n="">Short summary</label>
+      <input id="reportSummary" maxlength="200" autocomplete="off">
+      <label for="reportSteps" data-i18n="">Steps to reproduce</label>
+      <textarea id="reportSteps" rows="4" maxlength="6000"></textarea>
+      <label for="reportActual" data-i18n="">What happened</label>
+      <textarea id="reportActual" rows="3" maxlength="6000"></textarea>
+      <label for="reportExpected" data-i18n="">What you expected (optional)</label>
+      <textarea id="reportExpected" rows="3" maxlength="6000"></textarea>
+      <label for="reportContext" data-i18n="">Optional context: object, UTC, browser, source badge</label>
+      <textarea id="reportContext" rows="2" maxlength="2000"></textarea>
+    </fieldset>
+    <div class="actions"><button id="previewReport" type="button" disabled data-i18n="">Preview report</button><button id="downloadReport" type="button" disabled data-i18n="">Download JSON report</button></div>
+    <p id="reportStatus" role="status" data-i18n="">No report has been sent.</p>
+    <label for="reportPreview" data-i18n="">Report preview (selectable for manual copying)</label>
+    <textarea id="reportPreview" rows="10" readonly aria-label="Report preview"></textarea>
+  </section>
+</main>
+<script type="module" src="/assets/info/info.mjs"></script>
+</body>
+</html>

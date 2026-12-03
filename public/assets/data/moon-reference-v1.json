@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "purpose": "Fixed-epoch lunar surface reference, not a current ephemeris or a synchronized cache.",
+  "provenance": {
+    "provider_id": "jpl-development-ephemeris-local",
+    "model_id": "DE440s",
+    "kernel_file": "de440s.bsp",
+    "kernel_sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+    "kernel_source_url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp",
+    "kernel_retrieved_at_utc": null,
+    "epoch_utc": "2024-12-31T23:58:50.816085+00:00",
+    "evaluation_tdb": {
+      "part1": 2460676.0,
+      "part2": 0.5000000000039007,
+      "scale": "tdb"
+    },
+    "computational_timescale": "TDB converted from requested UTC with Skyfield",
+    "reference_frame": "Heliocentric ecliptic and equinox of J2000 (ECLIPJ2000)",
+    "origin": "Sun center",
+    "position_unit": "kilometer",
+    "velocity_unit": "kilometer per second",
+    "preparation_script": "scripts/prepare-desktop-reference.py",
+    "credit": "NASA/JPL Solar System Dynamics DE440; NAIF kernel distribution; Park et al. (2021), doi:10.3847/1538-3881/abd414",
+    "use_rules": "https://naif.jpl.nasa.gov/naif/rules.html",
+    "credit_guidance": "https://naif.jpl.nasa.gov/naif/credit.html",
+    "source_scope": "Derived numerical JSON, not a modified SPK or a copy of the SPICE Toolkit.",
+    "limitations": [
+      "Simultaneous geometric heliocentric states; no light-time, aberration or topocentric correction.",
+      "Planet object IDs/types are catalog compatibility categories; kernel_target identifies the actual physical center or system barycenter.",
+      "Coverage is authoritative in TDB; civil UTC coverage endpoints assume the bundled leap-second data.",
+      "Bundled leap data has no published expiry; requested UTC is after its last recorded transition. The unchanged offset is assumed, so conversion is provisional."
+    ]
+  },
+  "moon": {
+    "object_id": "moon",
+    "slug": "moon",
+    "name": "Moon",
+    "object_type": "moon",
+    "radius_km": 1737.4,
+    "display_color_hex": "#d5d7dd",
+    "source": {
+      "source_id": "ssv-de440s-fixed-moon-reference-v1",
+      "name": "JPL DE440s fixed lunar reference (not current)",
+      "provider": "NASA/JPL Development Ephemeris; SSV reference preparation",
+      "provider_url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp",
+      "license_name": "NASA/JPL numerical data; NAIF use/redistribution rules and attribution; not SSV's code license",
+      "tier": "derived",
+      "badge_label": "Reference snapshot - not current",
+      "notes": "Bundled fixed-epoch reference for lunar surface exploration, NOT the current Moon position. The Moon and physical Earth-center anchor share the listed epoch and ECLIPJ2000 frame. Only display placement follows the approximate Earth/Earth-Moon-barycenter marker using this fixed offset; that translation is not a new scientific state, orbital propagation or current lunar phase. No remote sync has occurred. The legacy last_synced_at_utc field holds the reference epoch only, not retrieval or ingestion time. Importing an existing science cache takes precedence."
+    },
+    "data_quality": {
+      "label": "Reference snapshot - not current",
+      "tier": "derived",
+      "summary": "Bundled fixed-epoch reference for lunar surface exploration, NOT the current Moon position. The Moon and physical Earth-center anchor share the listed epoch and ECLIPJ2000 frame. Only display placement follows the approximate Earth/Earth-Moon-barycenter marker using this fixed offset; that translation is not a new scientific state, orbital propagation or current lunar phase. No remote sync has occurred. The legacy last_synced_at_utc field holds the reference epoch only, not retrieval or ingestion time. Importing an existing science cache takes precedence."
+    },
+    "composition": {
+      "summary": "Silicate body with anorthositic crust, basaltic maria, mantle, and a small iron-rich core.",
+      "confidence": "confirmed",
+      "principal_components": [
+        "silicate mantle",
+        "anorthositic crust",
+        "basalt",
+        "small iron-rich core"
+      ],
+      "water_ice_status": "confirmed",
+      "water_ice_summary": "Water ice and other volatiles are confirmed in permanently shadowed polar regions; hydrated material also occurs.",
+      "evidence_note": "Returned samples, spectroscopy, radar, and impact experiments constrain the composition and volatile inventory.",
+      "source_name": "NASA Moon facts",
+      "source_url": "https://science.nasa.gov/moon/facts/"
+    },
+    "state_vector": {
+      "epoch_utc": "2024-12-31T23:58:50.816085Z",
+      "reference_frame": "Heliocentric ecliptic and equinox of J2000 (ECLIPJ2000)",
+      "origin_body": "Sun center",
+      "position_km": {
+        "x_km": -26578609.940366562,
+        "y_km": 144309763.5245361,
+        "z_km": -38307.68263160248
+      },
+      "velocity_km_s": {
+        "x_km_s": -28.85663871879194,
+        "y_km_s": -5.082972411774012,
+        "z_km_s": 0.03834556083221411
+      },
+      "distance_from_sun_km": 146736947.70693654,
+      "distance_from_earth_km": 381738.39838003577,
+      "units": {
+        "distance": "kilometer",
+        "velocity": "kilometer per second",
+        "time": "second"
+      },
+      "target_definition": "Moon physical center (NAIF 301)",
+      "known_limitations": [
+        "Bundled fixed-epoch reference for lunar surface exploration, NOT the current Moon position. The Moon and physical Earth-center anchor share the listed epoch and ECLIPJ2000 frame. Only display placement follows the approximate Earth/Earth-Moon-barycenter marker using this fixed offset; that translation is not a new scientific state, orbital propagation or current lunar phase. No remote sync has occurred. The legacy last_synced_at_utc field holds the reference epoch only, not retrieval or ingestion time. Importing an existing science cache takes precedence."
+      ],
+      "kernel_target": {
+        "target_naif_id": 301,
+        "target_kind": "physical_center",
+        "origin_naif_id": 10,
+        "kernel_chain": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            301
+          ]
+        ]
+      }
+    },
+    "last_synced_at_utc": "2024-12-31T23:58:50.816085Z",
+    "sort_order": 4,
+    "reference_parent": {
+      "object_id": "earth",
+      "state_vector": {
+        "epoch_utc": "2024-12-31T23:58:50.816085Z",
+        "reference_frame": "Heliocentric ecliptic and equinox of J2000 (ECLIPJ2000)",
+        "origin_body": "Sun center",
+        "position_km": {
+          "x_km": -26730662.29891104,
+          "y_km": 144658567.192011,
+          "z_km": -7643.589381038396
+        },
+        "velocity_km_s": {
+          "x_km_s": -29.78926224271246,
+          "y_km_s": -5.52946487412767,
+          "z_km_s": 9.448867180363513e-06
+        },
+        "distance_from_sun_km": 147107543.74745178,
+        "distance_from_earth_km": 0.0,
+        "units": {
+          "distance": "kilometer",
+          "velocity": "kilometer per second",
+          "time": "second"
+        },
+        "target_definition": "Earth physical center (NAIF 399)",
+        "known_limitations": [],
+        "kernel_target": {
+          "target_naif_id": 399,
+          "target_kind": "physical_center",
+          "origin_naif_id": 10,
+          "kernel_chain": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              399
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Preserve the reviewed upstream notice bytes, including its original wording.
+/third_party/proxy_tools/0.1.0/LICENSE.txt -text
+/third_party/microsoft-webview2/1.0.3856.49/LICENSE.txt -text
+/third_party/microsoft-webview2/1.0.3856.49/NOTICE.txt -text

@@ -1,0 +1,5 @@
+ssv-diagnostic, .diagnostic-message { display: block; overflow-wrap: anywhere; }
+.diagnostic-notice { display: block; opacity: .8; font-size: .8em; margin-block: .35em; }
+ssv-diagnostic details, .diagnostic-message details { margin-block: .4em; }
+ssv-diagnostic summary, .diagnostic-message summary { cursor: pointer; }
+ssv-diagnostic pre, .diagnostic-message pre { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; unicode-bidi: plaintext; }

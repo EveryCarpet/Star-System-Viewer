@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-20",
+  "release_authorized": false,
+  "scope": "Selected scientific inputs in the explicit source snapshot; physical runtime assets checked separately from embedded source code. Not legal clearance or a complete scientific accuracy audit.",
+  "groups": [
+    {
+      "id": "nasa-moon-imagery",
+      "files": [
+        {
+          "path": "public/assets/moon/textures/moon_color_8k.webp",
+          "bytes": 3641784,
+          "sha256": "7172f96c732face9c187598bf54e3347926ee187e71764ef3d6582a38e0a4e55"
+        }
+      ],
+      "source_urls": [
+        "https://svs.gsfc.nasa.gov/4720/",
+        "https://svs.gsfc.nasa.gov/help/",
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      ],
+      "classification": "Reuse basis documented: NASA SVS public domain unless otherwise noted; retain NASA SVS / Ernie Wright credit and no endorsement. Not Apache-2.0 upstream imagery.",
+      "limitations": [
+        "Optimized aesthetic color map, not scientific terrain.",
+        "Raw/runtime identity known; exact pixel/encoder reproduction and original retrieval time not established."
+      ]
+    },
+    {
+      "id": "iau-lunar-names",
+      "files": [
+        {
+          "path": "public/assets/moon/labels/moon_iau_features.geojson",
+          "bytes": 9875209,
+          "sha256": "6be080ddb589dc223d876d0ba36eec5acefdbe0c4b74f811604cbdfe73154610"
+        }
+      ],
+      "source_urls": [
+        "https://planetarynames.wr.usgs.gov/Page/FAQ",
+        "https://planetarynames.wr.usgs.gov/GIS_Downloads"
+      ],
+      "classification": "Reuse basis documented: Gazetteer public-domain statement; credit IAU WGPSN and USGS; preserve official identifiers.",
+      "limitations": [
+        "9085 records independently verified against the preserved source using its declared UTF-8 encoding.",
+        "November 25 correction repairs 406 name fields and text in 856 records; coordinates, official links and clean-name aliases unchanged. Older Windows candidates retain the previous label asset.",
+        "Original retrieval time remains unknown; it is not the preparation date."
+      ]
+    },
+    {
+      "id": "jpl-numerical-references",
+      "files": [
+        {
+          "path": "public/assets/data/moon-reference-v1.json",
+          "bytes": 7562,
+          "sha256": "1988c5191e149aa385a6eee24023036d4c128753f5b4a8283ed38c9670e6a2d2"
+        },
+        {
+          "path": "public/assets/data/asteroid-references-v1.json",
+          "bytes": 54022,
+          "sha256": "2e8af0b66c9ddb8a661a45108e1526c51e0435307439069873bcc94c8de350fb"
+        },
+        {
+          "path": "backend/tests/fixtures/de440s_horizons_reference.json",
+          "bytes": 32049,
+          "sha256": "38131bb457920d3da15c48ea49136d3b73418b6516b65ce7511bc0c914f4747e"
+        }
+      ],
+      "source_urls": [
+        "https://ssd.jpl.nasa.gov/faq.html",
+        "https://ssd.jpl.nasa.gov/horizons/",
+        "https://naif.jpl.nasa.gov/naif/rules.html",
+        "https://naif.jpl.nasa.gov/naif/credit.html"
+      ],
+      "classification": "Current SSD policy identifies its data as public domain and requests citation/disclosure of modifications; not an Apache relicensing.",
+      "limitations": [
+        "Fixed Moon and 18 asteroid references are not current positions.",
+        "Horizons fixture retains its September 22 retrieval record. Raw/kernel historical retrieval gaps remain null.",
+        "No SPK or SPICE Toolkit is distributed here; this is derived numerical JSON."
+      ]
+    },
+    {
+      "id": "jpl-approximate-table",
+      "files": [
+        {
+          "path": "backend/app/services/approximate_planetary_ephemeris.py",
+          "bytes": 7721,
+          "sha256": "f4a3ab81579550facee3d5815798db74b1cfd873004f8e87fa1d09a6e1ddb173"
+        }
+      ],
+      "source_urls": [
+        "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+        "https://ssd.jpl.nasa.gov/faq.html"
+      ],
+      "classification": "Published JPL Table 1 numbers retain source credit; current SSD publication-permission question resolved for these numbers.",
+      "limitations": [
+        "The UTC approximation and Earth-Moon-barycenter compatibility limitation remain unchanged.",
+        "Reuse policy is separate from source request policy and astronomical accuracy."
+      ]
+    },
+    {
+      "id": "legacy-fixed-stellar-records",
+      "files": [
+        {
+          "path": "backend/app/services/horizons_ephemeris.py",
+          "bytes": 25388,
+          "sha256": "c6aa48fc00fa1008cdb7b81824cf8a2c789fed18f2529fc8ad99952d6fdfe07e"
+        }
+      ],
+      "source_urls": [
+        "https://simbad.cds.unistra.fr/guide/credits.htx",
+        "https://cds.unistra.fr/doc/terms.html",
+        "https://opendatacommons.org/licenses/odbl/1-0/",
+        "https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html",
+        "https://www.cosmos.esa.int/web/gaia-users/credits"
+      ],
+      "classification": "Six preserved legacy illustrations with explicit unverified-source, unknown-epoch and fixed-offset disclosures; source credits retained, not relabeled Apache-2.0 or certified accurate.",
+      "limitations": [
+        "Original catalog rows, query/retrieval date and per-value literature IDs are missing.",
+        "System marker is not a physical star; Proxima b/d are fixed illustrative offsets, not ephemerides.",
+        "CDS pages unavailable via this review tool; ESA page returned HTTP 451. No alternate access attempted.",
+        "New and cached API reads disclose legacy_unverified metadata; no proper motion, orbital phase or retrieval/measurement epoch is invented. See legacy-stellar-disclosures.md."
+      ]
+    },
+    {
+      "id": "authored-composition-summaries",
+      "files": [
+        {
+          "path": "backend/app/services/composition_catalog.py",
+          "bytes": 21053,
+          "sha256": "ef07ccd88f4fe8bae26386fbefc6a2891d21bb1c269bc82e795a99f5f2014464"
+        }
+      ],
+      "source_urls": [
+        "https://science.nasa.gov/solar-system/solar-system-facts/",
+        "https://science.nasa.gov/solar-system/planets/"
+      ],
+      "classification": "SSV-authored explanatory summaries with per-record NASA links, not copied agency pages or agency-certified conclusions.",
+      "limitations": [
+        "Not an independent fact check of every composition or ice claim. Keep inferred/unknown distinctions."
+      ]
+    },
+    {
+      "id": "conventional-units",
+      "files": [
+        {
+          "path": "backend/app/astronomy_units.py",
+          "bytes": 610,
+          "sha256": "6e26ac7adbf03fd91cd3d6ba6db2c59da5982875ccd6adc643b3a1b30cdea205"
+        }
+      ],
+      "source_urls": [
+        "https://www.iau.org/static/resolutions/IAU2012_English.pdf",
+        "https://www.iau.org/static/resolutions/IAU2015_English.pdf"
+      ],
+      "classification": "Named conventional physical-unit definitions, with existing source comments; not a proprietary catalog.",
+      "limitations": [
+        "This review pins source identity, not a new numerical certification."
+      ]
+    },
+    {
+      "id": "synthetic-test-data",
+      "files": [
+        {
+          "path": "backend/tests/fixtures/gaia_dr3_synthetic.csv",
+          "bytes": 612,
+          "sha256": "2c90a06f5d002df317eba530696c3ddbfe9d96621b6e3179f3a4f5047758ac5d"
+        },
+        {
+          "path": "backend/app/services/mock_ephemeris.py",
+          "bytes": 6558,
+          "sha256": "9cca204e4cf46fe0bbd59703f70ef1ea9fe859d32cfe6f32a3b6fde8d270b43e"
+        }
+      ],
+      "source_urls": [],
+      "classification": "Project-authored synthetic/demo values, not Gaia observations or a live ephemeris.",
+      "limitations": [
+        "The Gaia importer is code only: no Gaia catalog extract is shipped.",
+        "Tests/metadata must continue distinguishing synthetic data from observations."
+      ]
+    }
+  ],
+  "local_sources": [
+    {
+      "path": "public/assets/moon/source/lroc_color_16bit_srgb_8k.tif",
+      "bytes": 243289792,
+      "sha256": "db7808e878b6a55eb409bb231eab8deb477f84b5c9d7396d76ff73e5d54992d9",
+      "retrieved_at_utc": null
+    },
+    {
+      "path": "public/assets/moon/source/MOON_nomenclature_center_pts.zip",
+      "bytes": 23839830,
+      "sha256": "f569d887730693f653e46135731d87f7b03bbd02054c1ec0e9e010aec91893e0",
+      "retrieved_at_utc": null
+    }
+  ],
+  "lunar_source_zip": "public/assets/moon/source/MOON_nomenclature_center_pts.zip",
+  "lunar_runtime_labels": "public/assets/moon/labels/moon_iau_features.geojson",
+  "legacy_object_ids": [
+    "alpha_centauri_system",
+    "alpha_centauri_a",
+    "alpha_centauri_b",
+    "proxima_centauri",
+    "proxima_centauri_b",
+    "proxima_centauri_d"
+  ],
+  "source_policy_checks": [
+    {
+      "source": "NASA SVS 4720/help and NASA media guidance",
+      "reviewed_on": "2026-11-20",
+      "result": "Verified published reuse guidance; retain attribution and no endorsement; no separate restriction found for selected map."
+    },
+    {
+      "source": "USGS/IAU Gazetteer FAQ",
+      "reviewed_on": "2026-11-20",
+      "result": "Verified explicit public-domain statement and citation guidance."
+    },
+    {
+      "source": "JPL SSD FAQ and NAIF rules",
+      "reviewed_on": "2026-11-20",
+      "result": "Verified current numerical-data reuse guidance; prior blanket SSD publication-permission question superseded for selected numbers."
+    },
+    {
+      "source": "NASA Exoplanet Archive acknowledgements",
+      "reviewed_on": "2026-11-20",
+      "result": "Verified credit and original-literature citation guidance; does not recover the missing legacy source rows."
+    },
+    {
+      "source": "CelesTrak usage policy",
+      "attempted_on": "2026-11-20",
+      "result": "Timeout; no repeated fetch or catalog query. Last documented project review is November 18. No cached satellite data is included in the candidates."
+    },
+    {
+      "source": "CDS/SIMBAD terms and credits",
+      "attempted_on": "2026-11-20",
+      "result": "Not accessible through review tool; do not mark current terms reverified."
+    },
+    {
+      "source": "ESA Gaia credit guidance",
+      "attempted_on": "2026-11-20",
+      "result": "HTTP 451; access not retried or circumvented; no new Gaia data imported."
+    }
+  ],
+  "open_findings": [
+    {
+      "id": "texture-reproduction",
+      "kind": "reproducibility-not-permission",
+      "action": "At a future intentional preparation, record decoder/encoder versions and a reproducible derivative recipe. Current raw/runtime identities are known, not authenticated historical download receipts."
+    }
+  ],
+  "excluded": [
+    "raw Moon inputs",
+    "SPK kernels",
+    "owner science cache",
+    "private annotations",
+    "live/cached CelesTrak catalogs",
+    "Gaia catalog extract"
+  ],
+  "notes": "Policy review dates are preserved. November 25 corrects lunar text and exposes legacy stellar limitations without changing positions, texture, renderer, provider guards or private data.",
+  "asset_update_date": "2026-11-25",
+  "resolved_findings": [
+    {
+      "id": "lunar-text-encoding",
+      "resolved_on": "2026-11-25",
+      "scope": "Source runtime labels corrected and compared to the local official archive; previous Windows candidates remain preserved and require the final rebuild."
+    },
+    {
+      "id": "legacy-stellar-disclosure",
+      "resolved_on": "2026-11-25",
+      "scope": "Truthful runtime metadata and source-specific historical claims for all six records; numeric positions unchanged. Missing source rows/epochs and unverified historical terms remain disclosed, not recovered or certified."
+    }
+  ]
+}

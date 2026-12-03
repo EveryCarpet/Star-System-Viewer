@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "distribution": "proxy_tools",
+  "version": "0.1.0",
+  "retrieved_at_utc": "2026-10-27T02:42:38.8654277Z",
+  "upstream_commit": "db43f1e35d4f90a65c5a4d56d9e9af88212ec6e6",
+  "notice_url": "https://raw.githubusercontent.com/jtushman/proxy_tools/db43f1e35d4f90a65c5a4d56d9e9af88212ec6e6/LICENSE.txt",
+  "notice_sha256": "a428fb8a2e762af3eb0a6edbbb88e9b42ccfee80fd9b423958bcacf9b9abbfe4",
+  "source_url": "https://raw.githubusercontent.com/jtushman/proxy_tools/db43f1e35d4f90a65c5a4d56d9e9af88212ec6e6/proxy_tools/__init__.py",
+  "source_file": "proxy_tools/__init__.py",
+  "source_sha256": "d1539d95e1a713c068ca81d42e047b2c76568964cf277596d4e19efb22f476be",
+  "pypi_source_archive": "https://files.pythonhosted.org/packages/f2/cf/77d3e19b7fabd03895caca7857ef51e4c409e0ca6b37ee6e9f7daa50b642/proxy_tools-0.1.0.tar.gz",
+  "pypi_archive_sha256": "ccb3751f529c047e2d8a58440d86b205303cf0fe8146f784d1cbcd94f0a28010",
+  "verification": "Published 0.1.0 sdist, installed source and pinned upstream source are byte-identical. Sdist and installed metadata omit the license text.",
+  "metadata_license": "MIT",
+  "source_header_license": "BSD",
+  "notice_description": "Original upstream BSD-form notice retained verbatim, including its unusual final sentence; not rewritten into a standard license template.",
+  "limitation": "Preserving evidence resolves the missing-notice file, not the upstream metadata inconsistency or all third-party release obligations."
+}

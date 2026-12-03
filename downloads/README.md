@@ -29,8 +29,8 @@ optional, cached and rate-limited. No live telemetry or mission-navigation accur
 
 ## Integrity and Status
 
-The download is a private, unsigned test candidate, not a claim of public redistribution
-clearance. Repository access is required while the repository remains private.
+The download is an unsigned test candidate, not a claim of public redistribution
+clearance. Publishing the repository does not resolve separate third-party distribution conditions.
 The existing Microsoft-runtime distribution review remains open for a public Windows release;
 all original upstream notices and conditions remain inside the ZIP.
 

@@ -2,9 +2,15 @@
 
 ## Preface
 
-*Reserved for the project creator's own words.*
+This is EveryCarpet, the Human author. Everything but this has been done by Codex.
 
-[Editable Word edition](INTRODUCTION.docx?raw=true). Its first page is reserved for this preface; the introduction below begins after a real page break. GitHub's continuous Markdown view uses the divider below instead of paginated pages.
+I have intended to create the precursor and proof-of-concept to a ‘Google Maps for the Universe’. I am not by any means a programmer or, I believe, truly skilled at using AI.
+
+If any of you end up doing something significant with this, I ask that you buy me a Chipotle bowl, and continue to experience that difficult synthesis of being yourself and being moral.
+
+I thank you for your time and wish you well in your endeavors. May we all live happy, healthy, loving, and beautiful lives.
+
+[Editable Word edition](INTRODUCTION.docx?raw=true). The author's preface is followed by a real page break in Word; GitHub's continuous view uses the divider below.
 
 ---
 
